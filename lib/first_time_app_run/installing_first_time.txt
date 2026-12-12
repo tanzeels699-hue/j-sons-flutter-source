@@ -1,0 +1,6 @@
+Configure the Local Image Server once from the app's home screen using
+"Configure Image Server". The server URL and API key are saved in the platform's
+secure storage and reused by image uploads, downloads, and background sync.
+
+The API key is not bundled in the app. If the app is reinstalled or its secure
+storage is cleared, configure the server again.

@@ -1,0 +1,59 @@
+name: flutter_application_1
+description: "Customer Management System"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  pluto_grid: 8.1.0
+
+  # Local Database
+  sqflite: ^2.4.3
+  sqflite_common_ffi: ^2.4.5
+  path: ^1.9.1
+
+  # Firebase
+  firebase_core: ^4.11.0
+  cloud_firestore: ^6.6.0
+  connectivity_plus: ^7.3.1
+  workmanager: ^0.10.10
+  flutter_secure_storage: ^11.2.0
+
+  # Images
+  image_picker: ^1.2.2
+  open_file: ^3.5.10
+
+  # PDF
+  pdf: ^3.11.3
+
+  # Charts
+  fl_chart: ^0.68.0
+
+  path_provider: ^2.1.5
+  geolocator: ^14.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/J_&_SONS _ENTERPRISES (1).png
+    - assets/images/logo.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/images/logo.png
